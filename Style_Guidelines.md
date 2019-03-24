@@ -2,6 +2,7 @@
 L'exemple suivant illustre la forme que doit prendre tout fichier dans le projet.
 
 - Indentation : 4 espaces
+- Toujours englober les conditions et boucles avec des accolades, même s'il n'y a qu'une instruction
 - Toujours spécifier `@Override` sur les méthodes que l'on surcharge
 
 ```java
@@ -35,7 +36,12 @@ public class Example extends Other {
      */
     @Override
     public double method(Ex obj, int three) {
-        return obj.getNum / three;
+        if (obj != null) {
+            return obj.getNum / three;
+        }
+        else {
+            return 0.0;
+        }
     }
 }
 ```
