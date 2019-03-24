@@ -1,9 +1,14 @@
 ## Style guidelines
-L'exemple suivant illustre la forme que doit prendre tout fichier dans le projet.
-
+### Généralités
 - Indentation : 4 espaces
 - Toujours englober les conditions et boucles avec des accolades, même s'il n'y a qu'une instruction
 - Toujours spécifier `@Override` sur les méthodes que l'on surcharge
+- Lombok :
+    - Ne pas utiliser `@Data`, cela génère `EqualsAndHashCode` et `ToString` sur tous les champs, ce qui peut occasionner des exécutions cycliques quand on a des relations bidirectionnelles entre les classes
+    - Toujours utiliser `@EqualsAndHashCode` et `@ToString` en précisant les champs avec l'attribut `of=...`
+
+### Exemple
+L'exemple suivant illustre la forme que doit prendre tout fichier dans le projet.
 
 ```java
 /*
