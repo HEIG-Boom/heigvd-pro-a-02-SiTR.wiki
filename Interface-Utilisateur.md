@@ -15,3 +15,5 @@ Suite au développement de la fenêtre de paramètres sur IntelliJ, nous obtenon
 Comme l'image le montre, l'interface est très ressemblante à la maquette proposée. Cependant, nous avons remarqué que l'outil d'IntelliJ propose une solution statique pour notre fenêtre. C'est-à-dire que lorsque l'on ajoute un contrôleur, il faut retourner dans l'outil d'IntelliJ afin de modifier le nombre de lignes de contrôleurs proposées.
 
 Pour ces raisons, nous avons décidé que l'outil d'IntelliJ nous servirait de prototype et que l'interface utilisée par le programme serait refaite "à la main".
+
+Pour le faire : <https://www.geeksforgeeks.org/java-awt-gridbaglayout-class/>
