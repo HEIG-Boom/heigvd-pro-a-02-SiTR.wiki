@@ -17,3 +17,5 @@ Comme l'image le montre, l'interface est très ressemblante à la maquette propo
 Pour ces raisons, nous avons décidé que l'outil d'IntelliJ nous servirait de prototype et que l'interface utilisée par le programme serait refaite "à la main".
 
 Pour le faire : <https://www.geeksforgeeks.org/java-awt-gridbaglayout-class/>
+
+Peut-être pas : <https://intellij-support.jetbrains.com/hc/en-us/community/posts/206757989-GUI-Designer-Where-I-will-find-the-generated-code->
