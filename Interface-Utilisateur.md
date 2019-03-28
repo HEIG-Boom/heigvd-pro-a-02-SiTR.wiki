@@ -8,7 +8,7 @@ Après quelques recherche, nous avons décidé d'utiliser le GridBagLayout car i
 
 https://examples.javacodegeeks.com/desktop-java/swing/java-swing-layout-example/
 
-Suite au développement sur IntelliJ, nous obtenons ce résultat :
+Suite au développement de la fenêtre de paramètres sur IntelliJ, nous obtenons ce résultat :
 
 ![Fenêtre de paramètres](img/prototype_settings_window.png)
 
