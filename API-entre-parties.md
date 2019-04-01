@@ -1,0 +1,18 @@
+## API entre parties
+L'avancement sur le projet se fait sur trois fronts : les contrôleurs et les véhicules, la carte et les routes et l'interface.
+
+Chacune de ces parties a des dépendances sur les autres. Voici les interfaces qu'elles doivent proposer.
+
+### Modèle
+- Méthode fournissant la liste des scénarios.
+
+### Vehicles and controllers
+- Méthode fournissant la liste des contrôleurs.
+- Méthode fournissant les coordonnées du véhicule.
+
+### Map
+- Méthode fournissant la vitesse maximale de la route donnée.
+
+### GUI
+- Méthode fournissant la zone de simulation, sur laquelle la carte et les véhicules doivent être dessinés.
+- Méthodes fournissant la largeur et la hauteur de la zone de simulation.
