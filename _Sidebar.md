@@ -7,6 +7,9 @@
 
 [Diagrammes UML](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki/Mod%C3%A9lisation)
 
+### Modèles de simulation
+[Modèle de simulation du trafic](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki/Mod%C3%A8les-de-simulation-du-trafic)
+
 ### Développement
 [Style guidelines](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki/Style-Guidelines)
 
