@@ -10,6 +10,8 @@
 ### Développement
 [Style guidelines](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki/Style-Guidelines)
 
+[API entre parties](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki/API-entre-parties)
+
 [Interface utilisateur](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki/Interface-Utilisateur)
 
 ### Notes
