@@ -9,6 +9,7 @@ Chacune de ces parties a des dépendances sur les autres. Voici les interfaces q
 ### Vehicles and controllers
 - Méthode fournissant la liste des contrôleurs.
 - Méthode fournissant les coordonnées du véhicule.
+- Méthode fournissant la distance à partir du début de la `Lane`.
 
 ### Map
 - Méthode fournissant la vitesse maximale de la route donnée.
