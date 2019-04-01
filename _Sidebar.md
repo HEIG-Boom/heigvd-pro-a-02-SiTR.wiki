@@ -1,0 +1,16 @@
+## SiTR - Wiki
+
+[Home](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki)
+
+### Modélisation
+[Maquettes](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki/Maquettes)
+
+[Diagrammes UML](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki/Mod%C3%A9lisation)
+
+### Développement
+[Style guidelines](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki/Style-Guidelines)
+
+[Interface utilisateur](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki/Interface-Utilisateur)
+
+### Notes
+[Semaine 7](https://github.com/Laykel/heigvd-pro-a-02-SiTR/wiki/Semaine-7)
