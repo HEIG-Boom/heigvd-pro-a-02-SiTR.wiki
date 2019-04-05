@@ -3,6 +3,7 @@ L'avancement sur le projet se fait sur trois fronts : les contrôleurs et les v�
 Chacune de ces parties a des dépendances sur les autres. Voici les interfaces qu'elles doivent proposer.
 
 ### Modèle
+Pour `SettingsWindow` :
 - Méthode fournissant la liste des scénarios.
 - Méthode fournissant la liste des contrôleurs.
 
@@ -12,11 +13,10 @@ Chacune de ces parties a des dépendances sur les autres. Voici les interfaces q
 
 ### Map
 - Méthode fournissant la vitesse maximale de la route donnée.
-
-(Je pense plutôt que le véhicule devrait avoir un attribut Lane)- Méthode retournant la voie actuel d'un véhicule.
-- Méthode indiquant s'il existe une voie sur la gauche d'une voie.
+- Méthode retournant la voie actuelle d'un véhicule. (Je pense plutôt que le véhicule devrait avoir un attribut Lane.)
+- Méthode indiquant s'il existe une voie sur la gauche / la droite d'une voie.
 - Méthode indiquant si la voie sur la gauche / la droite du véhicule et libre ou non.
-- Méthode permettent à un véhicule de demander à changer de voie.
+- Méthode permettant à un véhicule de demander à changer de voie. (Retourne dans ce cas la nouvelle voie.)
 - Méthode fournissant les coordonnées d'un véhicule à partir d'une distance en référence au début de la `Lane`.
 
 ### GUI
