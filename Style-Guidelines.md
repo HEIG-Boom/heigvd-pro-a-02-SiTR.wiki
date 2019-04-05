@@ -1,11 +1,13 @@
 ## Style guidelines
 ### Généralités
-- Indentation : 4 espaces
-- Toujours englober les conditions et boucles avec des accolades, même s'il n'y a qu'une instruction
-- Toujours spécifier `@Override` sur les méthodes que l'on surcharge
+- Nous suivons les mêmes conventions qu'IntelliJ IDEA utilise par défaut.
+- Pour s'assurer du bon format du code, on peut donc cliquer sur `Code -> Reformat code` dans cet IDE.
+- Indentation : 4 espaces.
+- Toujours englober les conditions et boucles avec des accolades, même s'il n'y a qu'une instruction.
+- Toujours spécifier `@Override` sur les méthodes que l'on surcharge.
 - Lombok :
-    - Ne pas utiliser `@Data`, cela génère `EqualsAndHashCode` et `ToString` sur tous les champs, ce qui peut occasionner des exécutions cycliques quand on a des relations bidirectionnelles entre les classes
-    - Toujours utiliser `@EqualsAndHashCode` et `@ToString` en précisant les champs avec l'attribut `of=...`
+    - Ne pas utiliser `@Data`, cela génère `EqualsAndHashCode` et `ToString` sur tous les champs, ce qui peut occasionner des exécutions cycliques quand on a des relations bidirectionnelles entre les classes.
+    - Toujours utiliser `@EqualsAndHashCode` et `@ToString` en précisant les champs avec l'attribut `of=...`.
 
 ### Exemple
 L'exemple suivant illustre la forme que doit prendre tout fichier dans le projet.
@@ -25,7 +27,7 @@ import java.util.LinkedList;
  * @author Timon, Pumba
  */
 @Getter
-@ToString
+@ToString(of= {"field","ll"})
 public class Example extends Other {
     // Description of the field (if necessary)
     @Setter private int field;
