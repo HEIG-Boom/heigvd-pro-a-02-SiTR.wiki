@@ -12,6 +12,7 @@ Chacune de ces parties a des dépendances sur les autres. Voici les interfaces q
 
 ### Map
 - Méthode fournissant la vitesse maximale de la route donnée.
+
 (Je pense plutôt que le véhicule devrait avoir un attribut Lane)- Méthode retournant la voie actuel d'un véhicule.
 - Méthode indiquant s'il existe une voie sur la gauche d'une voie.
 - Méthode indiquant si la voie sur la gauche / la droite du véhicule et libre ou non.
