@@ -27,7 +27,7 @@ import java.util.LinkedList;
  * @author Timon, Pumba
  */
 @Getter
-@ToString(of= {"field","ll"})
+@ToString(of = {"field", "ll"})
 public class Example extends Other {
     // Description of the field (if necessary)
     @Setter private int field;
