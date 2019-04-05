@@ -6,10 +6,16 @@ Chacune de ces parties a des dépendances sur les autres. Voici les interfaces q
 Pour `SettingsWindow` :
 - Méthode fournissant la liste des scénarios.
 - Méthode fournissant la liste des contrôleurs.
+- Méthode fournissant la liste des comportements possibles pour les véhicules.
 
 ### Vehicles and controllers
 - Méthode fournissant la distance à partir du début de la `Lane`.
     - Done : `getPosition()`
+- Méthode fournissant la vitesse du véhicule.
+    - Done : `getSpeed()`
+- Méthode fournissant le temps d'attente moyen du véhicule.
+- Méthode fournissant le nombre d'accidents potentiels du véhicule.
+- Méthodes fournissant la position de départ d'un véhicule / sa position de fin.
 
 ### Map
 - Méthode fournissant la vitesse maximale de la route donnée.
