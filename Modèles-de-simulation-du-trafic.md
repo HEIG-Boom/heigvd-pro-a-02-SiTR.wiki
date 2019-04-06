@@ -36,3 +36,5 @@ Traffic Flow Dynamics : Data, Models and Simulation par Martin Treiber et Arne K
 [https://en.wikipedia.org/wiki/Intelligent_driver_model](https://en.wikipedia.org/wiki/Intelligent_driver_model)
 
 [http://www.mtreiber.de/trafficSimulationDe_html5_2016_06_29/IDM.html](http://www.mtreiber.de/trafficSimulationDe_html5_2016_06_29/IDM.html)
+
+[Microscopic Modeling of Human and Automated Driving:Towards Traffic-Adaptive Cruise Control](http://tud.qucosa.de/api/qucosa%3A24070/attachment/ATT-0/)
