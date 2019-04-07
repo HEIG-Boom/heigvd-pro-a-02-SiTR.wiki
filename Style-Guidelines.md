@@ -1,4 +1,3 @@
-## Style guidelines
 ### Généralités
 - Nous suivons les mêmes conventions qu'IntelliJ IDEA utilise par défaut.
 - Pour s'assurer du bon format du code, on peut donc cliquer sur `Code -> Reformat code` dans cet IDE.
