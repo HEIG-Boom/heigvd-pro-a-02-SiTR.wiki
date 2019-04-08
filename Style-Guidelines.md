@@ -23,16 +23,19 @@ import java.util.LinkedList;
 
 /**
  * Description of the class
+ *
  * @author Timon, Pumba
  */
 @Getter
 @ToString(of = {"field", "ll"})
 public class Example extends Other {
     // Description of the field (if necessary)
-    @Setter private int field;
+    @Setter
+    private int field;
 
     // Description of the field (if necessary)
-    @NonNull private LinkedList<Ex> ll;
+    @NonNull
+    private LinkedList<Ex> ll;
 
     /**
      * Description of the method
