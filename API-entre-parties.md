@@ -5,11 +5,11 @@ Chacune de ces parties a des dépendances sur les autres. Voici les interfaces q
 ### Modèle
 Pour `SettingsWindow` :
 - Méthode fournissant la liste des scénarios.
-    - Done : `ScenarioType.getScenarioNames()`
+    - Done : enum `ScenarioType`
 - Méthode fournissant la liste des contrôleurs.
-    - Done : `VehicleControllerType.getControllerNames()`
+    - Done : enum `VehicleControllerType`
 - Méthode fournissant la liste des comportements possibles pour les véhicules.
-    - Done : `VehicleBehaviourType.getVehicleBehaviourNames()`
+    - Done : enum `VehicleBehaviourType`
 
 ### Vehicles and controllers
 - Méthode fournissant la distance à partir du début de la `Lane`.
