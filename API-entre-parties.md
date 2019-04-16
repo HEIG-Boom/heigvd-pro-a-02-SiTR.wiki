@@ -34,3 +34,4 @@ Pour `SettingsWindow` :
 - Méthodes fournissant la largeur et la hauteur de la zone de simulation.
     - Done : `getMapWidth()`
     - Done : `getMapHeight()`
+- Méthodes fournissant les choix de l'utilisateur dans la fenêtre de paramètres
