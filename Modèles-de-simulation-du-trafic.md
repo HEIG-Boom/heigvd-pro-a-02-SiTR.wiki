@@ -28,7 +28,7 @@ L'Intelligent Driver Model n'est pas par défaut adapté à la simulation de con
 
 *"Since the IDM has no explicit reaction time and its driving behavior is given in term of a continuously differentiable acceleration function, the IDM describes more closely the characteristics of semi-automated driving by adaptive cruise control (ACC) than that of a human driver. However, it can easily be extended to capture human aspects like estimation errors, reaction times,or looking several vehicles ahead (see Chapter 12)"* -- Traffic Flow Dynamics : Data, Models and Simulation
 
-Malheureusement, le Human Driver Model semble trop compliqué à implémenter comme l'atteste Arne Kesting un des créateur du modèle [https://github.com/movsim/movsim/issues/1](Implementation of Human Driver Model (HDM)). 
+Malheureusement, le Human Driver Model semble trop compliqué à implémenter comme l'atteste Arne Kesting un des créateur du modèle [https://github.com/movsim/movsim/issues/1](Implementation of Human Driver Model \(HDM\)). 
 
 ### Sources
 Traffic Flow Dynamics : Data, Models and Simulation par Martin Treiber et Arne Kesting, chapitre 11 et 12
