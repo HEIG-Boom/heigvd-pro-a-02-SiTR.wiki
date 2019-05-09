@@ -39,6 +39,7 @@ public class Example extends Other {
 
     /**
      * Description of the method
+     *
      * @param obj Description of the parameter
      * @param three Description of the parameter
      * @return description of the return value
