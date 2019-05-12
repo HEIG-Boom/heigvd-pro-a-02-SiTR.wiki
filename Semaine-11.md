@@ -7,15 +7,15 @@
 
 ### Véhicules et contrôleurs
 - Les itinéraires sont fonctionnels dans une forme assez simple.
-- Travail en cours sur un modèle stochastique pour introduire de l'erreur dans les contrôleurs humains.
+- Modèle stochastique pour introduire de l'erreur dans les contrôleurs humains.
 - Travail en cours sur l'amélioration des itinéraires et sur l'intégration avec les routes.
 
 ### Carte et réseau routier
 - Des routes droites peuvent être dessinées. :1st_place_medal: 
 - Des routes courbes peuvent être dessinées.
-- Les routes et le background sont dessinées une seule fois, en background.
+- Les routes et le fond sont dessinées une seule fois, en background.
 
 ### GUI
-- Corrections en cours pour les boutons principaux.
+- Les boutons "Nouvelle simulation" et "Quitter" ont été corrigés.
 - Boutons "Pause", "Décélérer", "Accélérer" fonctionnels.
 - Début de modèle observateur pour lire les données des véhicules.
