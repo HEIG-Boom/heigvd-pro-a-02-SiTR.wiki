@@ -1,5 +1,5 @@
 ## Mouvement dans les groupes
-La partie interface étant globalement terminée (son amélioration est une tâche de priorité faible), un des membres du groupe "GUI" a migré dans le groupe "Carte" pour aider avec le retard.
+La partie interface étant globalement terminée (son amélioration est une tâche de priorité faible), un des membres (Alexandre) du groupe "GUI" a migré dans le groupe "Carte" pour aider avec le retard.
 
 ## Avancement
 ### Simulation
