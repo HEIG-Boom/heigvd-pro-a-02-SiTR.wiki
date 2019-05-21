@@ -15,7 +15,7 @@ La partie interface étant globalement terminée (son amélioration est une tâc
 ### Carte et réseau routier
 - La modélisation d'une route simple devrait être fonctionnelle.
 - La logique d'affichage est en cours de développement.
-- Des tests doivent être mené au plus vite.
+- Des tests doivent être menés au plus vite.
 
 ## Présentation intermédiaire
 - Consigner les événements importants du projet quelque part.
