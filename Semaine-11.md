@@ -1,3 +1,6 @@
+## Mouvements dans les groupes
+Alexandre a commencé le travail sur les statistiques, une fois sa contribution aux scénarios terminée. Luc l'a aidé dans cette partie.
+
 ## Avancement
 ### Simulation
 - Lecture correcte des paramètres entrés par l'utilisateur.
