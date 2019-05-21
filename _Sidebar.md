@@ -2,6 +2,8 @@
 
 [Home](https://github.com/HEIG-Boom/heigvd-pro-a-02-SiTR/wiki)
 
+[Style guidelines](https://github.com/HEIG-Boom/heigvd-pro-a-02-SiTR/wiki/Style-Guidelines)
+
 ### Modélisation
 [Maquettes](https://github.com/HEIG-Boom/heigvd-pro-a-02-SiTR/wiki/Maquettes)
 
@@ -14,9 +16,6 @@
 
 [Concurrence](https://github.com/HEIG-Boom/heigvd-pro-a-02-SiTR/wiki/Concurrence)
 
-### Standards
-[Style guidelines](https://github.com/HEIG-Boom/heigvd-pro-a-02-SiTR/wiki/Style-Guidelines)
-
 [Interface utilisateur](https://github.com/HEIG-Boom/heigvd-pro-a-02-SiTR/wiki/Interface-Utilisateur)
 
 ### Notes
@@ -25,3 +24,5 @@
 [Semaine 9](https://github.com/HEIG-Boom/heigvd-pro-a-02-SiTR/wiki/Semaine-9)
 
 [Semaine 11](https://github.com/HEIG-Boom/heigvd-pro-a-02-SiTR/wiki/Semaine-11)
+
+[Semaine 13](https://github.com/HEIG-Boom/heigvd-pro-a-02-SiTR/wiki/Semaine-13)
