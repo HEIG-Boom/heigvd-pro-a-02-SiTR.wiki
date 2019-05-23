@@ -11,4 +11,4 @@ Le Dr Jonas Chapuis nous a chaudement recommandé le [toolkit akka](https://akka
 En considérant toutes ces choses, et pour rester réalistes quant aux objectifs pour un projet de semestre, nous avons décidé, pour le moment en tout cas, de garder nos attentes initiales en matière d'échelle du programme. Les réseaux routiers que nous permettrons de représenter seront de petites tailles, et le nombre de véhicules sera donc adapté.
 
 ### Ne pas tout recalculer
-[Conseils de M. Peña] Rechercher des méthodes pour alléger la simulation, en privilégiant les calculs qui améneront de vrais changement dans la situation. (Étudier les frameworks de simulation existants.)
+[Conseils de M. Peña] Rechercher des méthodes pour alléger la simulation, en privilégiant les calculs qui amèneront de vrais changement dans la situation. (Étudier les frameworks de simulation existants.)
